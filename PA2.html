@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Experiment - Faculty Information webpage using flexbox</title>
+ <style>
+     body{
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #f9f9f9;
+  }
+  .site-header{
+   
+    background: #30656f;
+    color:#fff;
+    border: 1px solid #e0e4ef;
+    padding: 12px;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+   text-align: center;
+
+}
+  
+   .container{
+    display: flex;
+    background-color: #9ec0c7;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+   .card{
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    width: 220px;
+    text-align: center;
+    padding: 16px;
+    margin-top: 20px;
+  }
+  .avatar{
+    width: 70px; height: 70px;
+    background: #007bff; color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    margin: 0 auto 12px;
+   
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 10px;
+    border: 1px solid#ddd;
+
+  }
+  .add{
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background:#30656f;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+   .name{ font-weight: bold; font-size: 23px; }
+  .detail{ font-size: 18px; color: #555; margin: 2px 0; }
+ </style>
+ </head>
+ <body>
+  
+    <header class="site-header">
+        <h1>Faculty Information</h1>
+    </header>
+
+  <div class="container">
+  <div class="card">
+    <img class="avatar" src="maleexp.jpg">
+    <div class="name">Mr. Nischal Sharma</div>
+    <div class="detail">HOD</div>
+    <div class="detail">Chemistry</div>
+    <div class="detail">nischay123@gmail.com</div>
+    <button class="add">Know More</button>
+  </div>
+  <div class="card">
+    <img class="avatar" src="female.jpg">
+    <div class="name">Mrs. Riya Sharma</div>
+    <div class="detail">HOD</div>
+    <div class="detail">Maths</div>
+    <div class="detail">aanchal123@gmail.com</div>
+    <button class="add">Know More</button>
+  </div>
+  <div class="card">
+    <img class="avatar" src="female 2.jpg">
+    <div class="name">Ms. Richa Gupta</div>
+    <div class="detail">Head</div>
+    <div class="detail">Physics</div>
+    <div class="detail">richa123@gmail.com</div>
+    <button class="add">Know More</button>
+  </div>
+  <div class="card">
+    <img class="avatar" src="male2.jpg">
+    <div class="name">Mr. Deepak Sharma</div>
+    <div class="detail">Lab assistant</div>
+    <div class="detail">Computer science</div>
+    <div class="detail">deepak123@gmail.com</div>
+    <button class="add">Know More</button>
+  </div>
+</div><br><br><br>
+<hr>
+<p>RIDDHI AGARWAL</p>
+<P>2026B15310428</p>
+</body>
+</html>
