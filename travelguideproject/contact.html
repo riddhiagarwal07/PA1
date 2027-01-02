@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Explorer - Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Contact Us</h1>
+    <p>Let's Plan Your Next Adventure</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="guide.html">Travel Guide</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<main>
+
+<section>
+    <h2>Get in Touch</h2>
+
+    <div class="contact-box">
+        <h3>Contact Information</h3>
+        <p><b>Email:</b> travelexplorer@example.com</p>
+        <p><b>Phone:</b> +91 98765432100</p>
+        <p><b>Location:</b> India</p>
+    </div>
+</section>
+
+<section>
+    <h2>Plan Your Trip</h2>
+    <p>Fill out the form to share your travel preferences.</p>
+
+    <form>
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name"
+               placeholder="Enter your name" required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email"
+               placeholder="Enter your email" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone"
+               placeholder="Enter your phone number">
+
+        <label for="destination">Choose Destination:</label>
+        <select id="destination" name="destination">
+            <option>Goa</option>
+            <option>Manali</option>
+            <option>Jaipur</option>
+            <option>Kerala</option>
+            <option>Agra</option>
+            <option>Ladakh</option>
+            <option>Shimla</option>
+            <option>Udaipur</option>
+            <option>Varanasi</option>
+            <option>Darjeeling</option>
+            <option>Rishikesh</option>
+            <option>Andaman Islands</option>
+        </select>
+
+        <label for="travel">Type of Travel:</label>
+        <select id="travel" name="travel">
+            <option>Family Trip</option>
+            <option>Friends Trip</option>
+            <option>Solo Trip</option>
+            <option>Educational Trip</option>
+        </select>
+
+        <label for="people">Number of Travellers:</label>
+        <input type="number" id="people" name="people"
+               min="1" placeholder="Enter number of travellers">
+
+        <label for="message">Your Message:</label>
+        <textarea id="message" name="message"
+                  rows="5" placeholder="Tell us about your trip"></textarea>
+
+        <button type="submit">Submit</button>
+
+    </form>
+</section>
+
+</main>
+
+<div class="footer">
+    <p>© 2027 Travel Explorer | Explore More, Travel More</p>
+</div>
+
+</body>
+</html>
